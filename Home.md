@@ -5,30 +5,30 @@ VK SDK for Golang готовая реализация основных функ�
 
 ## Возможности
 
-- [API](https://github.com/SevereCloud/vksdk/tree/master/api#api)
+- [API](https://github.com/SevereCloud/vksdk/wiki/API)
   - Возвращает готовые структуры
   - Реализовано 400+ методов
   - Возможность изменять обработчик запросов
   - Возможность изменять HTTP клиент
   - Ограничитель запросов
   - Загрузка файлов
-- [Callback API](https://github.com/SevereCloud/vksdk/tree/master/callback#callback-api)
+- [Callback API](https://github.com/SevereCloud/vksdk/wiki/Callback)
   - Поддерживает все события
   - Возвращает готовые структуры
-- [Bots Long Poll API](https://github.com/SevereCloud/vksdk/tree/master/longpoll-bot#bots-long-poll-api)
+- [Bots Long Poll API](https://github.com/SevereCloud/vksdk/wiki/Bots-Long-Poll-API)
   - Поддерживает все события
   - Возвращает готовые структуры
   - Возможность изменять HTTP клиент
-- [User Long Poll API](https://github.com/SevereCloud/vksdk/tree/master/longpoll-user#user-long-poll-api)
+- [User Long Poll API](https://github.com/SevereCloud/vksdk/wiki/User-Long-Poll-API)
   - Возвращает готовые структуры
   - Возможность изменять HTTP клиент
 - [Streaming API](https://pkg.go.dev/github.com/SevereCloud/vksdk/streaming)
   - Возвращает готовые структуры
   - Возможность изменять HTTP клиент
-- [FOAF](https://github.com/SevereCloud/vksdk/tree/master/foaf#foaf)
+- [FOAF](https://github.com/SevereCloud/vksdk/wiki/FOAF)
   - Работает с пользователями и группами
   - Возвращает готовые структуры
-- [VK Mini Apps](https://github.com/SevereCloud/vksdk/tree/master/vkapps#vk-mini-apps)
+- [VK Mini Apps](https://github.com/SevereCloud/vksdk/wiki/VK-Mini-Apps)
   - Проверка параметров запуска
   - Промежуточный http обработчик
 - [Payments API](https://pkg.go.dev/github.com/SevereCloud/vksdk/payments)
