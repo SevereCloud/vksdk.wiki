@@ -2,6 +2,7 @@ VK SDK for Golang готовая реализация основных функ�
 
 - [PkgGoDoc](https://pkg.go.dev/github.com/SevereCloud/vksdk?tab=subdirectories)
 - [Чат](https://vk.me/join/AJQ1d6Or8Q00Y_CSOESfbqGt)
+- [Миграция до v2](https://github.com/SevereCloud/vksdk/wiki/%D0%9C%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE-v2)
 
 ## Возможности
 
