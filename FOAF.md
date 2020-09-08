@@ -1,4 +1,4 @@
-[![Documentation](https://godoc.org/github.com/SevereCloud/vksdk/foaf?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/foaf)
+[![Documentation](https://godoc.org/github.com/SevereCloud/vksdk/v2/foaf?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2/foaf)
 
 FOAF (акроним от Friend of a Friend - "друг друга") является машиночитаемым
 языком для описания людей, групп и отношений между ними.
