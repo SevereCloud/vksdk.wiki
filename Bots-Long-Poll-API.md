@@ -109,8 +109,8 @@ import (
 
 	"github.com/SevereCloud/vksdk/api"
 
-	longpoll "github.com/SevereCloud/vksdk/longpoll-bot"
-	"github.com/SevereCloud/vksdk/events"
+	longpoll "github.com/SevereCloud/vksdk/v2/longpoll-bot"
+	"github.com/SevereCloud/vksdk/v2/events"
 )
 
 func main() {
