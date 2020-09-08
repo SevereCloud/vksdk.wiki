@@ -1,6 +1,6 @@
 VK SDK for Golang готовая реализация основных функций VK API для языка Go.
 
-- [PkgGoDoc](https://pkg.go.dev/github.com/SevereCloud/vksdk?tab=subdirectories)
+- [PkgGoDoc](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2?tab=subdirectories)
 - [Чат](https://vk.me/join/AJQ1d6Or8Q00Y_CSOESfbqGt)
 - [Миграция до v2](https://github.com/SevereCloud/vksdk/wiki/%D0%9C%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE-v2)
 
@@ -32,9 +32,9 @@ VK SDK for Golang готовая реализация основных функ�
 - [VK Mini Apps](https://github.com/SevereCloud/vksdk/wiki/VK-Mini-Apps)
   - Проверка параметров запуска
   - Промежуточный http обработчик
-- [Payments API](https://pkg.go.dev/github.com/SevereCloud/vksdk/payments)
+- [Payments API](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2/payments)
   - Обрабатывает уведомления о платежах
-- [Скиллы Маруси](https://pkg.go.dev/github.com/SevereCloud/vksdk/marusia)
+- [Скиллы Маруси](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2/marusia)
   - Готовые структуры и методы
   - Обработка запросов от Маруси
 
@@ -42,7 +42,7 @@ VK SDK for Golang готовая реализация основных функ�
 
 ```shell
 # go mod init mymodulename
-go get github.com/SevereCloud/vksdk@latest
+go get github.com/SevereCloud/vksdk/v2@latest
 ```
 
 ## Примеры использования
@@ -58,10 +58,10 @@ package main
 import (
 	"log"
 
-	"github.com/SevereCloud/vksdk/api"
-	"github.com/SevereCloud/vksdk/api/params"
-	"github.com/SevereCloud/vksdk/longpoll-bot"
-	"github.com/SevereCloud/vksdk/object"
+	"github.com/SevereCloud/vksdk/v2/api"
+	"github.com/SevereCloud/vksdk/v2/api/params"
+	"github.com/SevereCloud/vksdk/v2/longpoll-bot"
+	"github.com/SevereCloud/vksdk/v2/object"
 )
 
 func main() {
