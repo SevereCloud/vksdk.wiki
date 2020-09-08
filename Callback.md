@@ -1,4 +1,4 @@
-[![Documentation](https://godoc.org/github.com/SevereCloud/vksdk/callback?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/callback)
+[![Documentation](https://godoc.org/github.com/SevereCloud/vksdk/v2/callback?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2/callback)
 [![VK](https://img.shields.io/badge/developers-%234a76a8.svg?logo=VK&logoColor=white)](https://vk.com/dev/callback_api)
 
 ## Подключение Callback API
@@ -112,9 +112,9 @@ import (
 	"net/http"
 	"os"
 
-	"github.com/SevereCloud/vksdk/api"
-	"github.com/SevereCloud/vksdk/callback"
-	"github.com/SevereCloud/vksdk/events"
+	"github.com/SevereCloud/vksdk/v2/api"
+	"github.com/SevereCloud/vksdk/v2/callback"
+	"github.com/SevereCloud/vksdk/v2/events"
 )
 
 func main() {
