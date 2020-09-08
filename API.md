@@ -1,4 +1,4 @@
-[![Documentation](https://godoc.org/github.com/SevereCloud/vksdk/api?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/api)
+[![Documentation](https://godoc.org/github.com/SevereCloud/vksdk/v2/api?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2/api)
 [![VK](https://img.shields.io/badge/developers-%234a76a8.svg?logo=VK&logoColor=white)](https://vk.com/dev/first_guide)
 
 Данная библиотека поддерживает версию API **5.122**.
@@ -17,7 +17,7 @@ vk := api.NewVK("<TOKEN>")
 - `groups.get` с extended=1 -> `vk.GroupsGetExtended(api.Params{})`
 
 Список всех методов можно найти на
-[данной странице](https://pkg.go.dev/github.com/SevereCloud/vksdk/api?tab=doc#VK).
+[данной странице](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2/api?tab=doc#VK).
 
 Пример запроса [`users.get`](https://vk.com/dev/users.get)
 
@@ -32,7 +32,7 @@ if err != nil {
 
 ### Параметры
 
-[![документация](https://godoc.org/github.com/SevereCloud/vksdk/api/params?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/api/params)
+[![документация](https://godoc.org/github.com/SevereCloud/vksdk/v2/api/params?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2/api/params)
 
 Модуль params предназначен для генерации параметров запроса.
 
@@ -102,7 +102,7 @@ log.Print(response)
 
 ### Execute
 
-[![документация](https://godoc.org/github.com/SevereCloud/vksdk/errors?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/api#VK.Execute)
+[![документация](https://godoc.org/github.com/SevereCloud/vksdk/v2/api?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2/api#VK.Execute)
 [![VK](https://img.shields.io/badge/developers-%234a76a8.svg?logo=VK&logoColor=white)](https://vk.com/dev/execute)
 
 Универсальный метод, который позволяет запускать последовательность других
