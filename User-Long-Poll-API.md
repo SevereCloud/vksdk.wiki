@@ -1,4 +1,4 @@
-[![Documentation](https://godoc.org/github.com/SevereCloud/vksdk/longpoll-user?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/longpoll-user)
+[![Documentation](https://godoc.org/github.com/SevereCloud/vksdk/longpoll-user?status.svg)](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2/longpoll-user)
 [![VK](https://img.shields.io/badge/developers-%234a76a8.svg?logo=VK&logoColor=white)](https://vk.com/dev/using_longpoll)
 
 ## Подключение User Long Poll API
@@ -101,7 +101,7 @@ import (
 
 	"github.com/SevereCloud/vksdk/api"
 
-	longpoll "github.com/SevereCloud/vksdk/longpoll-user"
+	longpoll "github.com/SevereCloud/vksdk/v2/longpoll-user"
 )
 
 func main() {
