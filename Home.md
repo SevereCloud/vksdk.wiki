@@ -76,7 +76,7 @@ func main() {
 	}
 
 	// Инициализируем longpoll
-	lp, err := longpoll.NewLongpoll(vk, group[0].ID)
+	lp, err := longpoll.NewLongPoll(vk, group[0].ID)
 	if err != nil {
 		log.Fatal(err)
 	}
