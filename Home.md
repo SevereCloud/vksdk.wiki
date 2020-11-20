@@ -1,5 +1,7 @@
 VK SDK for Golang готовая реализация основных функций VK API для языка Go.
 
+Данная библиотека поддерживает версию API **5.126**.
+
 - [PkgGoDoc](https://pkg.go.dev/github.com/SevereCloud/vksdk/v2?tab=subdirectories)
 - [Чат](https://vk.me/join/AJQ1d6Or8Q00Y_CSOESfbqGt)
 - [Миграция до v2](https://github.com/SevereCloud/vksdk/wiki/%D0%9C%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F-%D0%B4%D0%BE-v2)
