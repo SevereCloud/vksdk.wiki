@@ -18,7 +18,7 @@ VK SDK for Golang готовая реализация основных функ�
 - [Callback API](https://github.com/SevereCloud/vksdk/wiki/Callback)
   - Поддерживает все события
   - Возвращает готовые структуры
-- [Bots Long Poll API](https://github.com/SevereCloud/vksdk/wiki/Bots-Long-Poll-API)
+- [Bots Long Poll API](https://github.com/SevereCloud/vksdk/blob/master/longpoll-bot/README.md)
   - Поддерживает все события
   - Возвращает готовые структуры
   - Возможность изменять HTTP клиент
